@@ -1,0 +1,11 @@
+.env*
+.DS_Store
+__pycache__/
+.venv/
+private/
+*.xml
+*.zip
+*.csv
+*.json
+*.db*
+node_modules/
